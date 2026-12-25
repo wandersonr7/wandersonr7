@@ -8,7 +8,7 @@ I build and break small cloud and infrastructure systems, then document how I fo
 | --- | --- | --- |
 | [Cloud Operations Lab](https://github.com/wandersonr7/CLOUD-OPERATIONS-LAB) | Docker troubleshooting and incident reports. 9 incidents, each reproducible with one command. | CI runs all 9 on every push |
 | [Linux Admin Lab](https://github.com/wandersonr7/linux-admin-lab) | Linux problems below the application: permissions, sudo, SSH, systemd, logrotate. 6 drills in Ubuntu 24.04 containers. | CI runs all 6 on every push |
-| [OmniRoute Cloud](https://github.com/wandersonr7/OMNIROUTE-CLOUD) | FastAPI gateway with retries, circuit breaker and failover. Docker and Terraform for AWS. | 21 tests in CI. Not deployed to AWS yet |
+| [OmniRoute Cloud](https://github.com/wandersonr7/OMNIROUTE-CLOUD) | FastAPI gateway with retries, circuit breaker and failover. Docker and Terraform for AWS. | 23 tests in CI. [Deployed to AWS for a test](https://github.com/wandersonr7/OMNIROUTE-CLOUD/blob/main/docs/aws-test-deployment.md), then removed |
 
 The [portfolio page](https://github.com/wandersonr7/Cloud-Portfolio) links the case studies.
 
